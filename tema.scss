@@ -1,0 +1,25 @@
+/*-- scss:defaults --*/
+$primary: #ffd60a;
+$secondary: #003049;
+
+/* principales */
+$body-bg: #669bbc; // fondo
+$body-color: #0d1b2a; // texto
+$link-color: #b0c4b1; // enlaces
+$border-color: #C7C3B7; // líneas
+$code-block-bg: #C7C3B7; // fondo de código
+
+/* barra de navegación */
+$navbar-bg: #4a5759;// fondo
+$navbar-fg: #dedbd2;// texto
+
+/* tipografia */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+$font-family-sans-serif: "Playfair", sans-serif;
+
+h1, h2, h3, h4, h5 {
+  font-family: "Playfair", sans-serif;
+}
+
+
